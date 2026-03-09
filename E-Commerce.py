@@ -35,7 +35,7 @@ class Product:
 
 
 @dataclass
-class CartItem:
+class CartItem: 
     product: Product
     qty: int = 1
 
